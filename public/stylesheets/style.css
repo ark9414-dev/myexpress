@@ -1,0 +1,179 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(180deg, #f5f7fb 0%, #eef2ff 100%);
+  color: #1f2937;
+}
+
+.page-shell {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 48px 20px 64px;
+}
+
+.hero {
+  margin-bottom: 24px;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #4f46e5;
+}
+
+.hero h1,
+.panel h2 {
+  margin: 0;
+}
+
+.hero h1 {
+  font-size: clamp(2.4rem, 6vw, 4rem);
+  line-height: 1.05;
+}
+
+.lead {
+  max-width: 48rem;
+  margin: 12px 0 0;
+  color: #4b5563;
+  font-size: 1.05rem;
+}
+
+.panel {
+  margin-top: 20px;
+  padding: 20px;
+  border: 1px solid rgba(79, 70, 229, 0.12);
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.88);
+  box-shadow: 0 20px 45px rgba(15, 23, 42, 0.06);
+  backdrop-filter: blur(10px);
+}
+
+.panel h2 {
+  margin-bottom: 16px;
+  font-size: 1.2rem;
+}
+
+.status-message {
+  min-height: 1.25rem;
+  margin: 0 0 12px;
+  color: #4b5563;
+}
+
+.status-message[data-type='success'] {
+  color: #047857;
+}
+
+.status-message[data-type='error'] {
+  color: #b91c1c;
+}
+
+.record-form {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.form-actions {
+  display: flex;
+  gap: 10px;
+  align-items: end;
+}
+
+.record-form label {
+  display: grid;
+  gap: 8px;
+  font-size: 0.95rem;
+}
+
+.record-form input,
+.search-row input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+.record-form button,
+.search-row button {
+  align-self: end;
+  padding: 12px 18px;
+  border: 0;
+  border-radius: 12px;
+  background: #4f46e5;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.record-form button.secondary,
+.table-btn {
+  background: #334155;
+}
+
+.table-btn {
+  padding: 8px 12px;
+  border: 0;
+  border-radius: 10px;
+  color: #fff;
+  cursor: pointer;
+}
+
+.table-btn.danger {
+  background: #b91c1c;
+}
+
+.row-actions {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-start;
+}
+
+.search-row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 12px;
+}
+
+.table-wrap {
+  margin-top: 16px;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 14px 12px;
+  border-bottom: 1px solid #e5e7eb;
+  text-align: left;
+}
+
+thead th {
+  background: #f8fafc;
+  font-weight: 700;
+}
+
+@media (max-width: 720px) {
+  .record-form,
+  .search-row {
+    grid-template-columns: 1fr;
+  }
+
+  .form-actions,
+  .row-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .record-form button,
+  .search-row button {
+    width: 100%;
+  }
+}

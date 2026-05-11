@@ -1,0 +1,70 @@
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>電費變化觀測站</title>
+  <link rel="stylesheet" href="/stylesheets/style.css">
+</head>
+
+<body>
+  <main class="page-shell">
+    <section class="hero">
+      <p class="eyebrow">Electricity price tracker</p>
+      <h1>電費變化觀測站</h1>
+      <p class="lead">記錄日期、商品名稱與價格，快速查看電費相關數據的變化。</p>
+    </section>
+
+    <section class="panel">
+      <h2>資料輸入</h2>
+      <p class="status-message" id="formStatus" aria-live="polite"></p>
+      <form class="record-form" id="recordForm">
+        <label>
+          日期
+          <input type="date" name="date" required />
+        </label>
+        <label>
+          商品名稱
+          <input type="text" name="itemName" placeholder="例如：夏季電價" required />
+        </label>
+        <label>
+          商品價格
+          <input type="number" name="price" placeholder="0" min="0" step="0.01" required />
+        </label>
+        <div class="form-actions">
+          <button type="submit" id="submitButton">新增資料</button>
+          <button type="button" id="cancelEditButton" class="secondary" hidden>取消編輯</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="panel">
+      <h2>簡易查詢</h2>
+      <div class="search-row">
+        <input type="search" id="searchInput" placeholder="輸入關鍵字，例如：電價、夏季、2026" />
+        <button type="button" id="searchButton">搜尋</button>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>日期</th>
+              <th>商品名稱</th>
+              <th>價格</th>
+              <th>操作</th>
+            </tr>
+          </thead>
+          <tbody id="recordsTableBody">
+            <tr>
+              <td colspan="4">載入中...</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="/javascripts/app.js"></script>
+</body>
+
+</html>
